@@ -1,0 +1,20 @@
+# Dependencias e build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Testes
+coverage/
+reports/
+.stryker-tmp/
+
+# Ambiente
+.env
+.env.*
+!.env.example
+
+# Sistema operacional e editores
+.DS_STORE
+Thumbs.db
+.idea/
+*.log
